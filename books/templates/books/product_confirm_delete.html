@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block title %}Видалення книги{% endblock %}
+
+{% block content %}
+    <h2>Видалення книги</h2>
+    <p>Ви дійсно хочете видалити книгу «{{ product.title }}» ({{ product.author }})?</p>
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit" class="btn-danger">Так, видалити</button>
+        <a href="{% url 'product_list' %}">Скасувати</a>
+    </form>
+{% endblock %}

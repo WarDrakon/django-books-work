@@ -62,3 +62,32 @@ button {
 button:hover {
     background-color: #218838;
 }
+
+a.btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #28a745;
+    color: white;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+a.btn:hover {
+    background-color: #218838;
+}
+
+a.btn-danger,
+button.btn-danger {
+    background-color: #dc3545;
+}
+
+a.btn-danger:hover,
+button.btn-danger:hover {
+    background-color: #c82333;
+}
+
+.errorlist {
+    color: #dc3545;
+    margin: 0 0 5px;
+    padding-left: 18px;
+}

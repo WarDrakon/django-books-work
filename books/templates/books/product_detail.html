@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% load books_extras %}
+
+{% block title %}{{ product.title }}{% endblock %}
+
+{% block content %}
+    <h2>{{ product.title }}</h2>
+    <ul>
+        <li><b>Автор:</b> {{ product.author }}</li>
+        <li><b>Рік:</b> {{ product.year }}</li>
+        <li><b>Жанр:</b> {{ product.genre }}</li>
+        <li><b>Ціна:</b> {{ product.price|uah }}</li>
+    </ul>
+    <p>
+        <a class="btn" href="{% url 'product_edit' product.pk %}">Редагувати</a>
+        <a class="btn btn-danger" href="{% url 'product_delete' product.pk %}">Видалити</a>
+        <a href="{% url 'product_list' %}">← До списку</a>
+    </p>
+{% endblock %}
